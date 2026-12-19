@@ -98,7 +98,7 @@ const go=async()=>{const v=i.value.trim();if(!v)return;b.disabled=true;e.textCon
 if(r=='ok'){try{localStorage.setItem('ok2',SIG)}catch(x){}d.remove();document.querySelectorAll('header,main').forEach(x=>x.inert=false);return}
 e.textContent=r=='used'?'Dieses Passwort wurde schon zu oft benutzt.':r=='err'?'Keine Verbindung. Versuch es noch einmal.':'Das Passwort ist leider falsch.';box.classList.remove('shake');void box.offsetWidth;box.classList.add('shake');i.select()};
 b.onclick=go;d.querySelector('.pw button').onclick=()=>i.type=i.type=='password'?'text':'password';i.onkeydown=ev=>{if(ev.key=='Enter')go()};document.body.append(d);document.querySelectorAll('header,main').forEach(x=>x.inert=true);i.focus()}
-const SHEET_URL='',PASSWORT_HASH='',CODE_URL='';
+const SHEET_URL='https://script.google.com/macros/s/AKfycbxsFn5mWfnxcYf1iiHzxw-boLMZbGOgf0OeAYAe0D6V6ZovKi9VVVVFmmixxwUHZCQuyw/exec',PASSWORT_HASH='',CODE_URL='';
 const FORM_ID='1FAIpQLSd_iOa2iWq5jDHqk03w-1A04PF8BidiqHwCqQJWHiePAJGsCg';
 const ENTRY={name:'',thema:'',text:''};
 const FORM_OK=!!(ENTRY.name&&ENTRY.thema&&ENTRY.text);
