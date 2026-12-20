@@ -98,7 +98,7 @@ const go=async()=>{const v=i.value.trim();if(!v)return;b.disabled=true;e.textCon
 if(r=='ok'){try{localStorage.setItem('ok2',SIG)}catch(x){}d.remove();document.querySelectorAll('header,main').forEach(x=>x.inert=false);return}
 e.textContent=r=='used'?'Dieses Passwort wurde schon zu oft benutzt.':r=='err'?'Keine Verbindung. Versuch es noch einmal.':'Das Passwort ist leider falsch.';box.classList.remove('shake');void box.offsetWidth;box.classList.add('shake');i.select()};
 b.onclick=go;d.querySelector('.pw button').onclick=()=>i.type=i.type=='password'?'text':'password';i.onkeydown=ev=>{if(ev.key=='Enter')go()};document.body.append(d);document.querySelectorAll('header,main').forEach(x=>x.inert=true);i.focus()}
-const SHEET_URL='https://script.google.com/macros/s/AKfycbxNt5QF95vGe5FmfqVpc-wj79Njjo5k6K1QSVY_iEdHqXd-wfb7wKbgULj5ztKfZyiCcQ/exec',PASSWORT_HASH='',CODE_URL='';
+const SHEET_URL='https://script.google.com/macros/s/AKfycbxNt5QF95vGe5FmfqVpc-wj79Njjo5k6K1QSVY_iEdHqXd-wfb7wKbgULj5ztKfZyiCcQ/exec',PASSWORT_HASH='c68a7e237ac7f94bcaf5c14f4bf013d8364d0bd7bd4a13acdfcfb79d77aa69f4,4e66734c3697c8df3d0340ed44d78919c5fd6809a1e38052f9a29c89d82ff653,5de5e8682fb872eeab94d3005d811c46d3fa4b8323457d8a29c38ad2d109f86c',CODE_URL='';
 const FORM_ID='1FAIpQLSd_iOa2iWq5jDHqk03w-1A04PF8BidiqHwCqQJWHiePAJGsCg';
 const ENTRY={name:'',thema:'',text:''};
 const FORM_OK=!!(ENTRY.name&&ENTRY.thema&&ENTRY.text);
